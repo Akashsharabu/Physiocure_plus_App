@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="rose">#8A28F8</color>
+    <color name="purple_700">#0066FF</color>
+    <color name="blue">#2196F3</color>
+    <color name="gray">#B0B0B0</color>
+
+
+    <!-- Accent Colors -->
+    <color name="green">#4CAF50</color> <!-- Used for outline button text and theme -->
+    <color name="light_green">#E8F5E9</color> <!-- Background of the screen -->
+    <color name="yellow">#FFD54F</color> <!-- Used for trophy background -->
+
+    <!-- Text Colors -->
+    <color name="dark_gray">#555555</color>
+
+    <!-- Button / UI States (Optional) -->
+    <color name="green_pressed">#388E3C</color>
+    <color name="yellow_pressed">#FFC107</color>
+</resources>
